@@ -4,7 +4,7 @@ from ..models import models, schemas
 
 
 def create(db: Session, resource):
-    # Create a new instance of the Resource model with the provided data
+    # Create a new instance of the Resource model with the provided data using the reference in the order controller
     db_resource = models.Resource(
         item=resource.item,
         amount=resource.amount

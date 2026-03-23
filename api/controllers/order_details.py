@@ -4,7 +4,7 @@ from ..models import models, schemas
 
 
 def create(db: Session, order_detail):
-    # Create a new instance of the OrderDetail model with the provided data
+    # Create a new instance of the OrderDetail model with the provided data using the reference in the order controller
     db_order_detail = models.OrderDetail(
         order_id=order_detail.order_id,
         sandwich_id=order_detail.sandwich_id,

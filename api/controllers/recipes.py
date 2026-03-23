@@ -4,7 +4,7 @@ from ..models import models, schemas
 
 
 def create(db: Session, recipe):
-    # Create a new instance of the Recipe model with the provided data
+    # Create a new instance of the Recipe model with the provided data using the reference in the order controller
     db_recipe = models.Recipe(
         sandwich_id=recipe.sandwich_id,
         resource_id=recipe.resource_id,
